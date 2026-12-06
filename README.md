@@ -168,9 +168,9 @@ Here, $\theta$ represents model parameters, $\eta$ represents the learning rate,
 
 A language model, for example, estimates probability distributions over possible next tokens based on preceding context. It then generates output using a decoding strategy that selects among possible continuations. One of the most influential developments in modern AI was the Transformer architecture, which introduced an attention-based approach to processing sequences. Its fundamental scaled dot-product attention operation is:
 
-$
+$$
 \mathrm{Attention}(Q,K,V) = \mathrm{softmax}\left(\frac{QK^\top}{\sqrt{d_k}}\right)V
-$
+$$
 
 Attention allows a model to assign different importance to different elements of an input sequence and capture relationships between them. These mathematical operations, when combined into large architectures and trained using enormous datasets, produce increasingly sophisticated capabilities. But what fascinates me is the broader implication.
 
